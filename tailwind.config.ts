@@ -25,7 +25,7 @@ export default {
       },
       fontFamily: {
         serif: ['Zodiak', 'Fraunces', 'Georgia', 'serif'],
-        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        sans: ['"Plus Jakarta Sans Variable"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
         script: ['"Great Vibes"', 'cursive'],
         // insegna retrò: titoletti, timbri e scritte scorrevoli
         retro: ['Oswald', 'Impact', 'sans-serif'],

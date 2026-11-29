@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://le-rose-2.netlify.app/sitemap.xml

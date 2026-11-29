@@ -1,0 +1,23 @@
+# Le Rose 2 — Ristorante e Pizzeria a Castel Maggiore
+
+> Ristorante e pizzeria a Castel Maggiore (BO, Bologna): pesce secondo il mercato, carne alla griglia, primi della tradizione e pizza (47 pizze in carta). Menu fissi per gruppi e menù delle feste.
+
+- Indirizzo: Via della Costituzione, 1, 40013 Castel Maggiore (BO). Parcheggio pubblico adiacente, veranda coperta.
+- Telefono: +39 051 712502
+- Orari: tutti i giorni, pranzo 12:00–14:30, cena 19:00–23:30
+- Prenotazione online: https://accomodati.app/milano/pizzeria-rose-due
+- Facebook: https://www.facebook.com/p/Le-Rose-Due-Officialpage-100067163235512/
+
+## Pagine
+
+- [Home](https://le-rose-2.netlify.app/): il locale, le specialità, la cantina, le recensioni, le domande frequenti e i contatti
+- [Menu con i prezzi](https://le-rose-2.netlify.app/menu): carta completa, menu per gruppi e menù delle feste
+- [Menu completo in testo](https://le-rose-2.netlify.app/llms-full.txt): tutti i piatti e i prezzi in formato leggibile
+
+## Domande frequenti
+
+- **Quali sono gli orari di Le Rose 2?** Siamo aperti tutti i giorni: a pranzo dalle 12:00 alle 14:30 e a cena dalle 19:00 alle 23:30.
+- **Come si prenota un tavolo?** Puoi prenotare online dal sito, scegliendo giorno, orario e numero di persone, oppure chiamare lo +39 051 712502.
+- **Dove si trova il ristorante e c’è parcheggio?** Siamo in Via della Costituzione, 1, 40013 Castel Maggiore (BO). Accanto al locale c’è un parcheggio pubblico e abbiamo una veranda coperta.
+- **Che cosa si mangia da Le Rose 2?** Pesce, carne alla griglia, primi della tradizione e pizza: in carta ci sono 47 pizze, oltre ad antipasti, insalatone e dolci. Il pesce varia ogni giorno secondo il mercato.
+- **Organizzate pranzi e cene per gruppi o aziende?** Sì, abbiamo menu fissi per gruppi, di carne o di pesce, a €40 con bevande incluse. Il dettaglio è nella pagina del menu.

@@ -48,7 +48,7 @@ export function HScroll({ children, className = '', tone = 'dark' }: Props) {
 
   return (
     <div className="relative">
-      <div ref={ref} className={`no-scrollbar overflow-x-auto ${className}`}>
+      <div ref={ref} className={`no-scrollbar overflow-x-auto overflow-y-hidden overscroll-x-contain ${className}`}>
         {children}
       </div>
       <button
