@@ -42,19 +42,19 @@ export function Story() {
           </div>
         </div>
 
-        {/* una sola foto: l'insegna della trattoria */}
+        {/* una sola foto: la veranda con l insegna */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8 }}
-          className="relative mx-auto w-full max-w-sm lg:max-w-md"
+          className="relative mx-auto w-full max-w-md lg:max-w-xl"
         >
           <img
-            src="/images/facade/insegna.webp"
-            alt="L'insegna Trattoria Pizzeria Le Rose 2"
+            src="/images/facade/veranda.webp"
+            alt="La veranda e l'insegna Trattoria Pizzeria Le Rose 2"
             loading="lazy"
-            className="relative aspect-[4/3] w-full rounded-[2rem] lg:aspect-[4/5] object-cover shadow-2xl"
+            className="relative aspect-[16/10] w-full rounded-[2rem] object-cover shadow-2xl"
           />
         </motion.div>
       </div>
