@@ -4,6 +4,13 @@
 export const siteInfo = {
   name: 'Le Rose 2',
   tagline: 'Ristorante & Pizzeria',
+  // Indirizzo pubblico del sito: usato per canonical, Open Graph, sitemap e dati strutturati.
+  siteUrl: 'https://le-rose-2.netlify.app',
+
+  // Dati legali per footer e informativa privacy: da farsi confermare dal cliente.
+  legalName: '[[DA COMPLETARE: ragione sociale del Titolare]]',
+  vatNumber: '[[DA COMPLETARE: Partita IVA]]',
+  privacyEmail: '[[DA COMPLETARE: email per richieste privacy]]',
 
   phone: '+39 051 712502',
   phoneHref: 'tel:+39051712502',

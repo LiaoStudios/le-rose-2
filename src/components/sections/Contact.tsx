@@ -1,3 +1,5 @@
+import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { Phone, MapPin, Navigation, Instagram, Facebook, Clock, CalendarCheck, ArrowUpRight } from 'lucide-react'
 import { Reveal } from '../ui/Reveal'
 import { SectionHeading } from '../ui/SectionHeading'
@@ -7,6 +9,7 @@ import { BookButton } from '../ui/BookButton'
 // Prenotazione + contatti in un'unica sezione: meno scroll su telefono.
 export function Contact() {
   const sameEveryDay = siteInfo.hours.every((h) => h.value === siteInfo.hours[0].value)
+  const [showMap, setShowMap] = useState(false)
 
   return (
     <section id="contatti" className="mx-auto max-w-6xl px-4 py-16 md:px-12 md:py-28">
@@ -99,13 +102,34 @@ export function Contact() {
             </div>
           </div>
 
-          <iframe
-            title="Mappa Le Rose 2"
-            src={siteInfo.mapsEmbed}
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            className="h-64 w-full border-0 grayscale-[30%] md:h-full md:min-h-[420px]"
-          />
+          {showMap ? (
+            <iframe
+              title="Mappa Le Rose 2"
+              src={siteInfo.mapsEmbed}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="h-64 w-full border-0 grayscale-[30%] md:h-full md:min-h-[420px]"
+            />
+          ) : (
+            // La mappa di Google si carica solo su richiesta: prima del clic nessun dato va a Google.
+            <div className="flex h-64 w-full flex-col items-center justify-center gap-4 bg-beige p-8 text-center md:h-full md:min-h-[420px]">
+              <MapPin size={36} className="text-red" />
+              <p className="max-w-xs text-sm leading-relaxed text-ink/70">
+                {siteInfo.address}, {siteInfo.cap} {siteInfo.city} ({siteInfo.province})
+              </p>
+              <button
+                type="button"
+                onClick={() => setShowMap(true)}
+                className="inline-flex items-center gap-2 rounded-full bg-red px-6 py-3 text-sm font-bold uppercase tracking-wider text-cream shadow-cta transition hover:bg-red-deep focus:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2"
+              >
+                <MapPin size={16} /> Mostra la mappa
+              </button>
+              <p className="max-w-xs text-xs leading-relaxed text-ink/55">
+                Caricando la mappa il tuo browser si collega a Google, che può impostare cookie.{' '}
+                <Link to="/privacy#cookie" className="underline hover:text-red">Dettagli</Link>
+              </p>
+            </div>
+          )}
         </div>
       </Reveal>
     </section>

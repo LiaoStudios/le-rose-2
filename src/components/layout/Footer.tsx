@@ -63,8 +63,15 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-16 border-t border-cream/10 pt-8 text-center text-xs uppercase tracking-widest text-cream/40">
-          © {new Date().getFullYear()} Le Rose 2 · Ristorante &amp; Pizzeria · Tutti i diritti riservati
+        <div className="mt-16 space-y-3 border-t border-cream/10 pt-8 text-center text-xs text-cream/50">
+          <p className="uppercase tracking-widest">
+            © {new Date().getFullYear()} Le Rose 2 · Ristorante &amp; Pizzeria · Tutti i diritti riservati
+          </p>
+          <p>
+            {siteInfo.legalName} · {siteInfo.address}, {siteInfo.cap} {siteInfo.city} ({siteInfo.province}) · P.IVA {siteInfo.vatNumber}
+            {' · '}
+            <Link to="/privacy" className="underline underline-offset-2 transition hover:text-red">Privacy e cookie</Link>
+          </p>
         </div>
       </div>
     </footer>

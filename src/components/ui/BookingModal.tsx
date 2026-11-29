@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import { ExternalLink, Phone, X } from 'lucide-react'
 import { useBooking } from '../../lib/booking'
 import { useScrollLock } from '../../lib/useScrollLock'
@@ -65,6 +66,9 @@ export function BookingModal() {
               <a href={siteInfo.phoneHref} className="inline-flex items-center gap-1.5 font-semibold hover:text-red">
                 <Phone size={13} /> Oppure chiama {siteInfo.phone}
               </a>
+              <Link to="/privacy" onClick={closeBooking} className="underline underline-offset-2 hover:text-red">
+                Come usiamo i tuoi dati
+              </Link>
             </div>
           </motion.div>
         </motion.div>

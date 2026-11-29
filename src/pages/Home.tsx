@@ -10,7 +10,9 @@ import { Memories } from '../components/sections/Memories'
 import { Gallery } from '../components/sections/Gallery'
 import { Reviews } from '../components/sections/Reviews'
 import { Contact } from '../components/sections/Contact'
+import { Faq } from '../components/sections/Faq'
 import { siteInfo } from '../data/siteInfo'
+import { restaurantJsonLd, faqJsonLd } from '../lib/seo'
 
 function scrollToId(id: string) {
   if (id === 'home') return window.scrollTo({ top: 0 })
@@ -33,26 +35,6 @@ export function Home() {
     }
   }, [location])
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Restaurant',
-    name: 'Le Rose 2',
-    servesCuisine: ['Pesce', 'Pizza', 'Italiana', 'Grigliata', 'Napoletana'],
-    priceRange: '€€',
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: siteInfo.address,
-      postalCode: siteInfo.cap,
-      addressLocality: siteInfo.city,
-      addressRegion: siteInfo.province,
-      addressCountry: 'IT',
-    },
-    telephone: siteInfo.phone,
-    hasMenu: '/menu',
-    openingHours: 'Mo-Su 12:00-14:30, Mo-Su 19:00-23:30',
-    sameAs: [siteInfo.social.facebook],
-  }
-
   return (
     <>
       <Helmet>
@@ -61,7 +43,10 @@ export function Home() {
           name="description"
           content="Le Rose 2, ristorante e pizzeria a Castel Maggiore (BO): pesce fresco, carne alla griglia, primi della tradizione e pizza napoletana. Porzioni abbondanti e ottimo rapporto qualità-prezzo."
         />
-        <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
+        <link rel="canonical" href={`${siteInfo.siteUrl}/`} />
+        <meta property="og:url" content={`${siteInfo.siteUrl}/`} />
+        <script type="application/ld+json">{JSON.stringify(restaurantJsonLd)}</script>
+        <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
       </Helmet>
 
       <Hero />
@@ -72,6 +57,7 @@ export function Home() {
       <Memories />
       <Reviews />
       <Gallery />
+      <Faq />
       <Contact />
     </>
   )

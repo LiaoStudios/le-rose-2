@@ -8,6 +8,7 @@ import { BookingModal } from './components/ui/BookingModal'
 import { BookingProvider } from './lib/booking'
 import { Home } from './pages/Home'
 import { MenuPage } from './pages/MenuPage'
+import { PrivacyPage } from './pages/PrivacyPage'
 
 // Each route element remounts on navigation, so a simple mount fade-in gives a
 // page transition without depending on an exit animation to finish first
@@ -25,6 +26,7 @@ function AnimatedRoutes() {
     <Routes>
       <Route path="/" element={<Page><Home /></Page>} />
       <Route path="/menu" element={<Page><MenuPage /></Page>} />
+      <Route path="/privacy" element={<Page><PrivacyPage /></Page>} />
       <Route path="*" element={<Page><Home /></Page>} />
     </Routes>
   )

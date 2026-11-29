@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async'
 import { Search, X, Phone, UtensilsCrossed, Wheat, Beef, Fish, Salad, Pizza, Carrot, CakeSlice, Wine, Coffee, type LucideIcon } from 'lucide-react'
 import { menu, coperto, type MenuCategory, type MenuItem } from '../data/menu'
 import { siteInfo } from '../data/siteInfo'
+import { absUrl, menuJsonLd } from '../lib/seo'
 import { BookButton } from '../components/ui/BookButton'
 import { Feste } from '../components/sections/Feste'
 import { Gruppi } from '../components/sections/Gruppi'
@@ -132,7 +133,11 @@ export function MenuPage() {
     <>
       <Helmet>
         <title>Menu | Le Rose 2 — Ristorante e Pizzeria</title>
-        <meta name="description" content="Il menu completo di Le Rose 2 con tutti i prezzi: antipasti, primi, pesce, carne alla griglia, oltre 50 pizze, insalatone, dolci, vini e menu per gruppi." />
+        <meta name="description" content="Il menu completo di Le Rose 2 a Castel Maggiore con tutti i prezzi: antipasti, primi, pesce, carne alla griglia, 47 pizze, insalatone, dolci, vini e menu per gruppi." />
+        <link rel="canonical" href={absUrl('/menu')} />
+        <meta property="og:url" content={absUrl('/menu')} />
+        <meta property="og:title" content="Menu | Le Rose 2 — Ristorante e Pizzeria" />
+        <script type="application/ld+json">{JSON.stringify(menuJsonLd)}</script>
       </Helmet>
 
       <header className="relative overflow-hidden bg-ink texture-wood px-4 pb-8 pt-28 text-center text-cream md:pb-12 md:pt-36">
